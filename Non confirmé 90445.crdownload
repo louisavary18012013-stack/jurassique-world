@@ -1,0 +1,142 @@
+MIME-Version: 1.0
+Date: Wed, 25 Mar 2026 20:25:25 +0100
+Message-ID: <CAOqwHTKmHA59rHVOXEKfeKpAVWjH8_Yw6PPPXoi9wTXWF3ZbAQ@mail.gmail.com>
+Subject: 
+From: Louis <louisavary18012013@gmail.com>
+To: Louis <louisavary18012013@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000e0ef4a064dde3ab1"
+
+--000000000000e0ef4a064dde3ab1
+Content-Type: text/plain; charset="UTF-8"
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b0e0f;
+    color: white;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+        url("images/hero.jpg") center/cover no-repeat;
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+.logo {
+    color: #1aff64;
+    letter-spacing: 2px;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+/* HERO TEXT */
+.hero-text {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.hero-text h2 {
+    font-size: 2.5em;
+}
+
+.hero-text button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #1aff64;
+    border: none;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px;
+    text-align: center;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: #151a1c;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8em;
+    opacity: 0.6;
+}
+
+--000000000000e0ef4a064dde3ab1
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"auto">body {<br>=C2=A0=C2=A0=C2=A0 margin: 0;<br>=C2=A0=C2=A0=
+=C2=A0 font-family: Arial, sans-serif;<br>=C2=A0=C2=A0=C2=A0 background-col=
+or: #0b0e0f;<br>=C2=A0=C2=A0=C2=A0 color: white;<br>}<br><br>a {<br>=C2=A0=
+=C2=A0=C2=A0 color: white;<br>=C2=A0=C2=A0=C2=A0 text-decoration: none;<br>=
+}<br><br>/* HERO */<br>.hero {<br>=C2=A0=C2=A0=C2=A0 height: 100vh;<br>=C2=
+=A0=C2=A0=C2=A0 background:<br>=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0 l=
+inear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),<br>=C2=A0=C2=A0=C2=A0=C2=
+=A0=C2=A0=C2=A0=C2=A0 url(&quot;images/hero.jpg&quot;) center/cover no-repe=
+at;<br>}<br><br>/* NAV */<br>.nav {<br>=C2=A0=C2=A0=C2=A0 display: flex;<br=
+>=C2=A0=C2=A0=C2=A0 justify-content: space-between;<br>=C2=A0=C2=A0=C2=A0 p=
+adding: 20px 40px;<br>}<br><br>.logo {<br>=C2=A0=C2=A0=C2=A0 color: #1aff64=
+;<br>=C2=A0=C2=A0=C2=A0 letter-spacing: 2px;<br>}<br><br>.nav ul {<br>=C2=
+=A0=C2=A0=C2=A0 display: flex;<br>=C2=A0=C2=A0=C2=A0 list-style: none;<br>=
+=C2=A0=C2=A0=C2=A0 gap: 20px;<br>}<br><br>/* HERO TEXT */<br>.hero-text {<b=
+r>=C2=A0=C2=A0=C2=A0 text-align: center;<br>=C2=A0=C2=A0=C2=A0 margin-top: =
+150px;<br>}<br><br>.hero-text h2 {<br>=C2=A0=C2=A0=C2=A0 font-size: 2.5em;<=
+br>}<br><br>.hero-text button {<br>=C2=A0=C2=A0=C2=A0 margin-top: 20px;<br>=
+=C2=A0=C2=A0=C2=A0 padding: 10px 25px;<br>=C2=A0=C2=A0=C2=A0 background: #1=
+aff64;<br>=C2=A0=C2=A0=C2=A0 border: none;<br>=C2=A0=C2=A0=C2=A0 cursor: po=
+inter;<br>}<br><br>/* SECTIONS */<br>.section {<br>=C2=A0=C2=A0=C2=A0 paddi=
+ng: 60px;<br>=C2=A0=C2=A0=C2=A0 text-align: center;<br>}<br><br>/* CARDS */=
+<br>.cards {<br>=C2=A0=C2=A0=C2=A0 display: flex;<br>=C2=A0=C2=A0=C2=A0 gap=
+: 20px;<br>=C2=A0=C2=A0=C2=A0 padding: 40px;<br>}<br><br>.card {<br>=C2=A0=
+=C2=A0=C2=A0 background: #151a1c;<br>=C2=A0=C2=A0=C2=A0 padding: 20px;<br>=
+=C2=A0=C2=A0=C2=A0 border-radius: 10px;<br>=C2=A0=C2=A0=C2=A0 flex: 1;<br>=
+=C2=A0=C2=A0=C2=A0 transition: 0.3s;<br>}<br><br>.card:hover {<br>=C2=A0=C2=
+=A0=C2=A0 transform: scale(1.05);<br>}<br><br>.card img {<br>=C2=A0=C2=A0=
+=C2=A0 width: 100%;<br>=C2=A0=C2=A0=C2=A0 border-radius: 6px;<br>}<br><br>/=
+* FOOTER */<br>footer {<br>=C2=A0=C2=A0=C2=A0 text-align: center;<br>=C2=A0=
+=C2=A0=C2=A0 padding: 20px;<br>=C2=A0=C2=A0=C2=A0 font-size: 0.8em;<br>=C2=
+=A0=C2=A0=C2=A0 opacity: 0.6;<br>}=C2=A0</div>
+
+--000000000000e0ef4a064dde3ab1--
